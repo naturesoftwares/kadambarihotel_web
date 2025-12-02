@@ -1,0 +1,15 @@
+	<script src="<?= base_url() ?>public/assets/js/jquery-min-3.6.0.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/slick.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/bootstrap.bundle.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/aos.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/jquery-ui.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/datepicker.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/wow.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/photoswipe.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/photoswipe-ui-default.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/gallery-popup.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/TweenMax.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/ScrollMagic.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/animation.gsap.min.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/scolling.js"></script>
+	<script src="<?= base_url() ?>public/assets/js/custom.js"></script>
