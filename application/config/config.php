@@ -533,3 +533,14 @@ $config['rewrite_short_tags'] = FALSE;
 | Array:		array('10.0.1.200', '192.168.5.0/24')
 */
 $config['proxy_ips'] = '';
+
+
+// if ($_SERVER["SERVER_NAME"] == 'localhost') :
+	# test payment key
+	define('KEY_ID', 'rzp_test_RnSMie5MWXZgbO');
+	define('KEY_SECRET', "ZbGuVwYwoNRPPfeLmdaAO4zf");
+// else :
+// 	# live payment key
+// 	define('KEY_ID', 'rzp_live_0PjWwALyIyHVOX');
+// 	define('KEY_SECRET', "k7YLXDSF5vNU0dbpLQWT6OuV");
+// endif;

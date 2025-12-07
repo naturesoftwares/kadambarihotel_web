@@ -49,16 +49,25 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 | Examples:	my-controller/index	-> my_controller/index
 |		my-controller/my-method	-> my_controller/my_method
 */
-$route['default_controller'] = 'Kdrest_Ctrl';
+$route['default_controller'] = 'Website_Ctrl';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
 
 
 
-$route['home']                          = 'Kdrest_Ctrl/index';
-$route['about-us']                      = 'Kdrest_Ctrl/about';
-$route['menu']                          = 'Kdrest_Ctrl/menu';
-$route['contact-us']                    = 'Kdrest_Ctrl/contact';
-$route['terms-and-conditions']          = 'Kdrest_Ctrl/terms';
-$route['privacy-and-policy']            = 'Kdrest_Ctrl/privacy';
-$route['rooms']                         = 'Kdrest_Ctrl/rooms';
+$route['home']                          = 'Website_Ctrl/index';
+$route['about-us']                      = 'Website_Ctrl/about';
+$route['menu']                          = 'Website_Ctrl/menu';
+$route['contact-us']                    = 'Website_Ctrl/contact';
+$route['terms-and-conditions']          = 'Website_Ctrl/terms';
+$route['privacy-and-policy']            = 'Website_Ctrl/privacy';
+$route['rooms']                         = 'Website_Ctrl/rooms';
+
+
+
+$route['cart']                          = 'Website_Ctrl/cart';
+$route['remove-cart-item']              = 'Website_Ctrl/removeCartItem';
+$route['update-cart']                   = 'Website_Ctrl/updateCart';
+$route['delete-all-cart-item']          = 'Website_Ctrl/deleteAllCartItem';
+$route['store']                         = 'Website_Ctrl/store';
+

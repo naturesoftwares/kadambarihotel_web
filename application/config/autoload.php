@@ -58,7 +58,7 @@ $autoload['packages'] = array();
 |
 |	$autoload['libraries'] = array('user_agent' => 'ua');
 */
-$autoload['libraries'] = array('session','email','upload');
+$autoload['libraries'] = array('database','session', 'cart');
 
 /*
 | -------------------------------------------------------------------
@@ -89,7 +89,7 @@ $autoload['drivers'] = array();
 |
 |	$autoload['helper'] = array('url', 'file');
 */
-$autoload['helper'] = array('url','form', 'file');
+$autoload['helper'] = array('url','captcha','global','text');
 
 /*
 | -------------------------------------------------------------------
@@ -133,3 +133,8 @@ $autoload['language'] = array();
 |	$autoload['model'] = array('first_model' => 'first');
 */
 $autoload['model'] = array();
+
+
+$autoload['time_zone'] = date_default_timezone_set('Asia/Kolkata');
+
+#error_reporting(0);

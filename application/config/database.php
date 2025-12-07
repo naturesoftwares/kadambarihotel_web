@@ -76,9 +76,9 @@ $query_builder = TRUE;
 $db['default'] = array(
 	'dsn'	=> '',
 	'hostname' => 'localhost',
-	'username' => '',
-	'password' => '',
-	'database' => '',
+	'username' => $_SERVER["SERVER_NAME"] == 'localhost' ?'root':'u879895879_kadambari',
+	'password' => $_SERVER["SERVER_NAME"] == 'localhost' ?'':'!S/YN9Hg',
+	'database' => $_SERVER["SERVER_NAME"] == 'localhost' ?'kadambarihotel':'u879895879_kadambari_db',
 	'dbdriver' => 'mysqli',
 	'dbprefix' => '',
 	'pconnect' => FALSE,
